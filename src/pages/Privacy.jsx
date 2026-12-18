@@ -13,7 +13,7 @@ export default function Privacy() {
         <p>
           {config.appName} does not collect, transmit, or share any personal information. The app has
           no accounts or login, and everything you create stays on your device. This policy applies to
-          the {config.appName} mobile app for Android and iOS (“the app”).
+          the {config.appName} mobile app for Android and iOS.
         </p>
 
         <h2>Information we collect</h2>
